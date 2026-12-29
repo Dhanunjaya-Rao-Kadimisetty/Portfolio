@@ -174,7 +174,7 @@ const educationData = [
     year: "2026",
     institution: "Baba Institute of Technology and Science",
     board: "JNTU-GV",
-    score: "Percentage: 79.9%",
+    score: "CGPA: 7.72",
   },
   {
     degree: "Diploma in Electronics and Communication Engineering",
